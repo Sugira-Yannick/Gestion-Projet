@@ -1,5 +1,7 @@
 # Gestion de projet
 
+> Dépôt archivé : ce cours est maintenu dans [Methodes-Agiles](https://github.com/Sugira-Yannick/Methodes-Agiles).
+
 Piloter un projet technique en administrateur : cadre agile, organisation de l'équipe, estimation et suivi, appliqués à l'infrastructure et à la cybersécurité.
 
 **Lire le cours :** https://sugira-yannick.github.io/Gestion-Projet/
